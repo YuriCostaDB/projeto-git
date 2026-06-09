@@ -1,4 +1,5 @@
-SELECT * FROM TABELA_1
+SELECT nome, idade, cidade FROM TABELA_1
 WHERE "idade" > 18
 AND "sexo" = 'F'
-ORDER BY "nome"
+AND cidade= 'Sao Paulo'
+ORDER BY nome;
